@@ -2,7 +2,7 @@ Any contribution is welcome!
 Want more:
 * unified commands
 * unit tests
-* user case 
+* user cases
 
 ## TODO commands
 * copy a key's value to another key

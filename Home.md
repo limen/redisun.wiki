@@ -1,6 +1,10 @@
-Welcome!
+Any contribution is welcome!
+Want more:
+* unified commands
+* unit tests
+* user case 
 
-## TODO list
-* Copy: copy a key's value to another key
-* Rename: rename a key
-* addMembers for set, list and zset
+## TODO commands
+* copy a key's value to another key
+* rename a key
+* add members for set, list and zset

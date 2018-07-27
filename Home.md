@@ -5,6 +5,11 @@ Want more:
 * user cases
 
 # TODO 
+
+## optimize
+
+* Use SSCAN/ZSCAN to trieve SET/ZSET data
+
 ## commands
 * copy a key's value to another key
 * rename a key

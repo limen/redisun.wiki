@@ -6,10 +6,11 @@ Want more:
 
 # TODO 
 
-## new data types
+## **new** data types
 
 * fixed length list
-* stack (FIFO, FILO)
+* stack
+* queue
 
 ## optimize
 

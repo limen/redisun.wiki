@@ -6,6 +6,11 @@ Want more:
 
 # TODO 
 
+## new data types
+
+* fixed length list
+* stack (FIFO, FILO)
+
 ## optimize
 
 * Use SSCAN/ZSCAN to trieve SET/ZSET data
